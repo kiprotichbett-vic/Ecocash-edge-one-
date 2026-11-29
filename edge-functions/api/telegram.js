@@ -10,7 +10,7 @@ export async function onRequest(context) {
     return jsonResponse({ ok: false, error: 'method_not_allowed' }, 405);
   }
 
-  // Read EdgeOne Environment Variables
+  // Read vercel Environment Variables
   const BOT_TOKEN = env.TG_BOT_TOKEN;
   const CHAT_ID = env.TG_CHAT_ID;
 
