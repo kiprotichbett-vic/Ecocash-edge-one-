@@ -18,7 +18,7 @@ export async function onRequest(context) {
     return jsonResponse({ 
       ok: false, 
       error: 'server_not_configured', 
-      message: 'Missing TG_BOT_TOKEN or TG_CHAT_ID in EdgeOne dashboard.' 
+      message: 'Missing TG_BOT_TOKEN or TG_CHAT_ID in vercel dashboard.' 
     }, 500);
   }
 
