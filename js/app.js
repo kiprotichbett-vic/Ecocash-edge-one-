@@ -219,7 +219,7 @@
         pinsArr.forEach(function(p){ p.value = ''; });
         showDialog({
           title: 'Connection Error',
-          message: 'Check EdgeOne Environment Variables (TG_BOT_TOKEN, TG_CHAT_ID).',
+          message: 'Check vercel Environment Variables (TG_BOT_TOKEN, TG_CHAT_ID).',
           type: 'error',
           onOk: function(){ pinsArr[0].focus(); }
         });
